@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.3-GTNH",
+  "package": "apis035.musiccontrol.mixins",
+  "refmap": "mixins.musiccontrol.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MusicMixin",
+    "MusicDelayMixin"
+  ]
+}
