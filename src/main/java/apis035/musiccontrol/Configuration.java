@@ -56,7 +56,7 @@ public class Configuration {
         "Setting to 0 removes the delay"
     })
     @Config.RangeInt(min = 0, max = 20 * 60)
-    @Config.DefaultInt(0)
+    @Config.DefaultInt(5)
     public static int minMusicDelay;
 
     @Config.Name("[11] Maximum music delay")
@@ -65,6 +65,6 @@ public class Configuration {
         "Setting to 0 removes the delay"
     })
     @Config.RangeInt(min = 0, max = 20 * 60)
-    @Config.DefaultInt(0)
+    @Config.DefaultInt(20)
     public static int maxMusicDelay;
 }
